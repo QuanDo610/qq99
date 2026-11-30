@@ -74,9 +74,17 @@ function eq(name, got, want) {
     // Cược mới: Bao Lô 3 số, 4 số, Đầu Đuôi, Xỉu Chủ
     const e3 = Calculator.enrichTicket({ date: '14/11/2026', player: 'B', mien: 'Nam', dai: 'TPHCM', loaiCuoc: 'Bao Lô 3 số', so: '918 454', tien: 1000, trung: '918' });
     eq('MN 3 càng 1k 1đài 2con thuKhach', e3.thuKhach, 28000);
-    eq('MN 3 càng 1k 1đài 2con nguonThu', e3.nguonThu, Math.floor((1000 * 17 * 76 * 1 * 2) / 100 / 1000) * 1000);
+    eq('MN 3 càng 1k 1đài 2con nguonThu', e3.nguonThu, Math.floor((1000 * 18 * 76 * 1 * 2) / 100 / 1000) * 1000);
     eq('MN 3 càng trúng 1 con', e3.trungNLo, 1);
     eq('MN 3 càng khachTrung', e3.khachTrung, 620000);
+
+    // Kiểm tra xác 2 số và 3 số bằng nhau tuyệt đối
+    const tHung2 = Calculator.enrichTicket({ player: 'Hung', mien: 'Nam', dai: 'Bình Dương', loaiCuoc: 'Bao Lô 2 số', so: '12', tien: 20000 });
+    const tHung3 = Calculator.enrichTicket({ player: 'Hung', mien: 'Nam', dai: 'Trà Vinh', loaiCuoc: 'Bao Lô 3 số', so: '612', tien: 20000 });
+    eq('Hưng 2 số và 3 số xác thu khách bằng nhau (280k)', tHung2.thuKhach, 280000);
+    eq('Hưng 2 số và 3 số xác nộp nguồn bằng nhau (273k)', tHung3.nguonThu, 273000);
+    eq('Hưng 2 số và 3 số thuKhach bằng nhau', tHung2.thuKhach, tHung3.thuKhach);
+    eq('Hưng 2 số và 3 số nguonThu bằng nhau', tHung2.nguonThu, tHung3.nguonThu);
 
     const e4 = Calculator.enrichTicket({ date: '14/11/2026', player: 'C', mien: 'Nam', dai: 'TPHCM', loaiCuoc: 'Bao Lô 4 số', so: '4426', tien: 1000, trung: '4426' });
     eq('MN 4 càng 1k 1đài 1con thuKhach', e4.thuKhach, 14000);

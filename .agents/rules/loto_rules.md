@@ -14,7 +14,7 @@
 - **Xỉu Chủ (G7 & ĐB)**: Điểm $\times 2\text{k} \times \text{Số đài} \times \text{Số con}$
 - **Nộp Nguồn (76%)**:
   $$\text{Xác Nguồn} = \left\lfloor \frac{\text{Điểm (VNĐ)} \times \text{Số lô} \times 76 \times \text{Số đài} \times \text{Số con}}{100 \times 1000} \right\rfloor \times 1000$$
-  *(Làm tròn: Bỏ phần lẻ nghìn, lấy số nghìn nguyên. Số lô: 2 số = 18 lô; 3 số = 17 lô; 4 số = 16 lô).*
+  *(Làm tròn: Bỏ phần lẻ nghìn, lấy số nghìn nguyên. Số lô: Bao lô 2, 3, 4 số đồng nhất 18 lô cho MN/MT và 27 lô cho MB).*
 
 ### B. Tiền Thưởng (Payout)
 - **Bao Lô 2 số & Đầu Đuôi**: Khách $\times 72$ ($1\text{k} \rightarrow 72\text{k}$), Nguồn trả $\times 74$ ($1\text{k} \rightarrow 74\text{k}$) $\rightarrow$ Q ăn chênh lệch $+2\text{k}$/nháy.

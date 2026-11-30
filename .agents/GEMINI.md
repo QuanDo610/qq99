@@ -55,7 +55,7 @@ Khi người dùng nhập số trúng, hệ thống hỗ trợ linh hoạt các 
 ### A. Miền Nam & Miền Trung (MN & MT)
 * **Bao Lô 2, 3, 4 số**:
   * **Thu Khách**: Điểm $\times 14\text{k} \times \text{Số đài} \times \text{Số con}$.
-  * **Nộp Nguồn (76%)**: $\text{Xác} = \lfloor (\text{Điểm} \times \text{Số lô} \times 76 \times \text{Số đài} \times \text{Số con}) / 100 / 1000 \rfloor \times 1000$. (2 số = 18 lô; 3 số = 17 lô; 4 số = 16 lô).
+  * **Nộp Nguồn (76%)**: $\text{Xác} = \lfloor (\text{Điểm} \times \text{Số lô} \times 76 \times \text{Số đài} \times \text{Số con}) / 100 / 1000 \rfloor \times 1000$. (Bao lô 2, 3, 4 số đồng nhất 18 lô cho MN/MT và 27 lô cho MB).
   * **Trả thưởng Khách**: 2 số ăn $\times 72$; 3 số ăn $\times 620$; 4 số ăn $\times 5.000$.
   * **Nguồn trả Q**: 2 số ăn $\times 74$; 3 số ăn $\times 650$; 4 số ăn $\times 5.500$.
 * **Đầu Đuôi & Xỉu Chủ**:

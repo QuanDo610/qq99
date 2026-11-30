@@ -65,8 +65,8 @@ Hệ thống hoạt động theo mô hình trung gian ăn chênh lệch 2 đầu
 | Khoản mục | KHÁCH HÀNG (Giá Tôi thu/trả) | NGUỒN (Giá Tôi nộp/nhận) | LỢI NHUẬN CỦA TÔI |
 | :--- | :--- | :--- | :--- |
 | **Bao Lô 2 số (1k/đài - 18 lô)** | **14k xác** \| Trúng **x72** (72k) | **13k xác** (13.68k) \| Trúng **x74** (74k) | **+1k xác** + **2k thưởng/nháy** |
-| **Bao Lô 3 số (1k/đài - 17 lô)** | **14k xác** \| Trúng **x620** (620k) | **12k xác** (12.92k) \| Trúng **x650** (650k) | **+2k xác** + **30k thưởng/nháy** |
-| **Bao Lô 4 số (1k/đài - 16 lô)** | **14k xác** \| Trúng **x5.000** (5.000k) | **12k xác** (12.16k) \| Trúng **x5.500** (5.500k) | **+2k xác** + **500k thưởng/nháy** |
+| **Bao Lô 3 số (1k/đài - 18 lô)** | **14k xác** \| Trúng **x620** (620k) | **13k xác** (13.68k) \| Trúng **x650** (650k) | **+1k xác** + **30k thưởng/nháy** |
+| **Bao Lô 4 số (1k/đài - 18 lô)** | **14k xác** \| Trúng **x5.000** (5.000k) | **13k xác** (13.68k) \| Trúng **x5.500** (5.500k) | **+1k xác** + **500k thưởng/nháy** |
 | **Đầu Đuôi (2 số - 2 lô: G8 + ĐB)** | Đánh 10k = **16k xác** (1.6k/1k) \| Trúng **x72** (720k) | Đánh 10k = **15k xác** (15.2k) \| Trúng **x74** (740k) | **+1k xác/10k** + **2k thưởng/1k** |
 | **Xỉu Chủ (3 số - G7 & ĐB)** | Đánh 1k = **2k xác** \| Trúng **x620** (620k) | Đánh 1k = **1.52k xác** \| Trúng **x650** (650k) | **Lãi xác** + **30k thưởng/nháy** |
 

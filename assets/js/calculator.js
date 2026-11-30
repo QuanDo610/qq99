@@ -21,7 +21,7 @@ const Calculator = {
     'Bao Lô 3 số': {
       name: 'Bao Lô 3 số',
       digitLength: 3,
-      prizes: { Nam: 17, Trung: 17, 'Bắc': 23 },
+      prizes: { Nam: 18, Trung: 18, 'Bắc': 27 },
       rateKhach: { Nam: 14000, Trung: 14000, 'Bắc': 21000 },
       multiplierKhach: 620,
       multiplierNguon: 650
@@ -29,7 +29,7 @@ const Calculator = {
     'Bao Lô 4 số': {
       name: 'Bao Lô 4 số',
       digitLength: 4,
-      prizes: { Nam: 16, Trung: 16, 'Bắc': 20 },
+      prizes: { Nam: 18, Trung: 18, 'Bắc': 27 },
       rateKhach: { Nam: 14000, Trung: 14000, 'Bắc': 21000 },
       multiplierKhach: 5000,
       multiplierNguon: 5500
